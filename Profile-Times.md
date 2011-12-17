@@ -1,3 +1,5 @@
+Following the cython profiling instructions [Cython Profiling] (http://docs.cython.org/src/tutorial/profiling_tutorial.html)
+
 In order to see how pyslurm was performing it was profiled with 10k+ jobs in the queue but on a quiet server :
 
        Mon Dec 12 17:33:25 2011    profile_tmp
