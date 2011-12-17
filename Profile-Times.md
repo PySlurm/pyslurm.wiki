@@ -26,6 +26,6 @@ In order to see how pyslurm was performing it was profiled following the [Cython
 
 So a summary of the times is approximately :
 
-* 0.024 seconds to load slurm job data
-* 0.264 seconds to retrieve the slurm data from C data structures and convert to Python data types
+* 0.024 seconds to load (__load) slurm job data
+* 0.264 seconds to retrieve the (__get) slurm data from C data structures and convert to Python data types
 * 0.118 seconds for the __get_select_jobinfo routine called by the get method for each jobs - hopefully this can be improved
