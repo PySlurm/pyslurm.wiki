@@ -1,4 +1,4 @@
-A quick collection of points related to pyslurm
+PySlurm is still very much a work in progress and the API and returned data types may change whilst development ideas are being tested.
 
 * [Build and Test](https://github.com/gingergeeks/pyslurm/wiki/Running-a-local-user-installation)
 
