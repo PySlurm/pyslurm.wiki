@@ -1,4 +1,4 @@
-When developing and testing PySlurm this is the general method I use :
+When developing and testing PySlurm this is an example of the general method I use :
 
 * Set the Python path to the Cython to build PySlurm and the PySlurm development library directory to be able to run PySlurm :
  
