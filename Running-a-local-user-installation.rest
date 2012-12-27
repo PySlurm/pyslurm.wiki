@@ -12,5 +12,11 @@ When developing and testing PySlurm this is the general method I use :
 
     cd /home/mark/pyslurm
 
-* Build PySlurm for the Slurm version
+* Build PySlurm for the Slurm version (see README.rst) without installing so we use PYTHONPATH :
+
+    python setup.py build --slurm=PATH_TO_SLURM_DIR
+
+* Run any of example programs if build was successful :
+
+   python examples/slurm_ctl.py
 
