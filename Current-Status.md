@@ -8,7 +8,7 @@ Once we are happy with that we plan to merge in some pull requests -
 * Cope with unicode strings.
 
 The current focus is -
-* Get the 15.08.x branches are stable.
+* Get the 15.08.x branches stable.
 * Start work on supporting the upcoming Slurm-16.05 release.
 * Improve the unit-tests and documentation.
 * Python3.x compatibility.
