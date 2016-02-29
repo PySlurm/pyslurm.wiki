@@ -7,4 +7,8 @@ Once we are happy with that we plan to merge in some pull requests -
 * Allow Cython-0.15 to work on the recent 15.08 branch.
 * Cope with unicode strings.
 
-Once the 15.08.x branches are stable, work will commence on supporting the upcoming Slurm-16.05 release. 
+The current focus is -
+* Get the 15.08.x branches are stable.
+* Start work on supporting the upcoming Slurm-16.05 release.
+* Improve the unit-tests and documentation.
+* Python3.x compatibility.
