@@ -1,6 +1,6 @@
 PySlurm is still very much a work in progress and the API and returned data types may change whilst development ideas are being tested.
 
-* [Project Status] (https://github.com/gingergeeks/pyslurm/wiki/status)
+* [Current Status] (https://github.com/gingergeeks/pyslurm/wiki/Current-status)
 
 * [Build and Test (Local Install)](https://github.com/gingergeeks/pyslurm/wiki/Running-a-local-user-installation)
 
