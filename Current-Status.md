@@ -10,5 +10,5 @@ Once we are happy with that we plan to merge in some pull requests -
 The current focus is -
 * Get the 15.08.x branches stable.
 * Start work on supporting the upcoming Slurm-16.05 release.
-* Improve the unit-tests and documentation.
+* Improve the examples and documentation and add some unit-tests.
 * Python3.x compatibility.
