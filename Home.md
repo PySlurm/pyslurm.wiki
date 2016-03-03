@@ -7,3 +7,5 @@ PySlurm is still very much a work in progress and the API and returned data type
 * [Profile Times](https://github.com/gingergeeks/pyslurm/wiki/Profile-Times)
 
 * [Checking for Memory Leaks](https://github.com/gingergeeks/pyslurm/wiki/Checking-for-Memory-Leaks)
+
+* [Using Latest Version of Cython](https://github.com/gingergeeks/pyslurm/wiki/Using-Latest-Version-of-Cython)
