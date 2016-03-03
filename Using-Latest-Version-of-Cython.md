@@ -1,4 +1,4 @@
-The version of Cython available from the repositories are likely to be older than the latest available release.  Often times it is quite older and can cause issues when Cython attempts to cythonize pyslurm.pyx to pyslurm.c.  Most of the PySlurm testing involves the latest version of Cython.
+The versions of Cython available from the repositories are likely to be older than the latest available release.  Often times it is quite older and can cause issues when Cython attempts to cythonize pyslurm.pyx to pyslurm.c.  Most of the PySlurm testing involves the latest version of Cython.
 
 To install the latest version of Cython from PyPi, run:
 ```
