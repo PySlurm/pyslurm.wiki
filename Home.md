@@ -9,3 +9,5 @@ PySlurm is still very much a work in progress and the API and returned data type
 * [Checking for Memory Leaks](https://github.com/gingergeeks/pyslurm/wiki/Checking-for-Memory-Leaks)
 
 * [Using Latest Version of Cython](https://github.com/gingergeeks/pyslurm/wiki/Using-Latest-Version-of-Cython)
+
+* [Slurm Completion Help](https://github.com/PySlurm/pyslurm/wiki/Slurm-Completion-Help)
