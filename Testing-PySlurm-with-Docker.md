@@ -293,5 +293,5 @@ Change directories and run tests:
 cd && nosetests -v /pyslurm/tests
 ```
 
-At this point, some of the tests will fail because some OS features are not populated inside the container whereas it would be on baremetal or virtual machines.
+At this point, some of the tests will fail because some OS features, such as Arch and OS, are not populated inside the container whereas it would be on baremetal or virtual machines.  You may comment out these tests and re-run nosetests.
 
