@@ -17,7 +17,7 @@ cd /home/giovanni
 curl -L https://github.com/cython/cython/archive/0.23.4.tar.gz | tar xz
 ```
 
-This will download and extract Cython version 0.23.4 to `/home/giovanni/cython-0.23.4`.  The binaries in the cython bin directory are static executables.  Therefore, you will only need to adjust two path's in order to compile PySlurm:
+This will download and extract Cython version 0.23.4 to `/home/giovanni/cython-0.23.4`.  The binaries in the cython `bin` directory are static executables.  Therefore, you will only need to adjust two path's in order to compile PySlurm:
 
 ```
 export PYTHONPATH=/home/giovanni/cython-0.23.4:$PYTHONPATH
