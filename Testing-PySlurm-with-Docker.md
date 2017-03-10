@@ -225,7 +225,7 @@ ENV SLURM_VERSION 16.05.6
 ENV SLURM_DOWNLOAD_MD5 0c7911e52443e9f5ad1fc381085ec183
 ```
 
-You can get the MD5 hashes from http://www.schedmd.com/#repos
+You can get the MD5 hashes from https://www.schedmd.com/downloads.php.
 
 Put all three files above in a directory.  From that directory, run the following to build the containter:
 
