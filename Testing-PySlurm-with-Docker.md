@@ -4,7 +4,7 @@ Create a Dockerfile based on a CentOS 7 image:
 
 ```
 FROM centos:7
-MAINTAINER "Giovanni Torres" <giovanni.torres@gmail.com>
+MAINTAINER "Giovanni Torres"
 
 RUN groupadd -r slurm && useradd -r -g slurm slurm
 
