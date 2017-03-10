@@ -220,8 +220,10 @@ stderr_logfile_backups=5
 
 Before building the container, be sure to edit the following ENV values in the Dockerfile depending on your desired version of Slurm:
 
+```
 ENV SLURM_VERSION 16.05.6
 ENV SLURM_DOWNLOAD_MD5 0c7911e52443e9f5ad1fc381085ec183
+```
 
 You can get the MD5 hashes from http://www.schedmd.com/#repos
 
