@@ -1,4 +1,4 @@
-## June 2016
+## July 2016
 We are continuing to refactor code and increase coverage of the Slurm API.  We hope to have PySlurm much more robust by the next major Slurm release.
 
 The current focus is:
@@ -6,3 +6,4 @@ The current focus is:
 * Improve the examples and documentation 
 * Add unit tests
 * Python3.x compatibility
+* Improve Slurm DB coverage
