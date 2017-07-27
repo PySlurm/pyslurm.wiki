@@ -1,4 +1,4 @@
-## July 2016
+## July 2017
 We are continuing to refactor code and increase coverage of the Slurm API.  We hope to have PySlurm much more robust by the next major Slurm release.
 
 The current focus is:
