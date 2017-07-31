@@ -1,6 +1,8 @@
-Do encode before passing to C, other wise, end up with the following error in Py3
+Do encode before passing to C, otherwise, end up with the following error in Py3
 - TypeError: expected bytes, str found
 
+Do encode before passing to Python function, which ultimately passes variable to C function:
+- AttributeError: 'bytes' object has no attribute 'encode'
 
 Don't use temporary python variables when passing to a C function
 - Obtaining char * from temporary Python value
