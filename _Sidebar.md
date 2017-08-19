@@ -13,6 +13,7 @@
 
 * [[Running a local user installation]]
 * [[Testing PySlurm with Docker]]
+* [[Continuous Integration]]
 * [[Updating PySlurm for New Slurm Releases]]
 * [[Using latest version of Cython]]
 * [[Strings and bytes in Cython]]
