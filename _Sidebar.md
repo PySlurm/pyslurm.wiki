@@ -7,6 +7,7 @@
 
 * [[Installing PySlurm]]
 * [[Basic Usage]]
+* [[API documentation]]
 
 **Development**
 
