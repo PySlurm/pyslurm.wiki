@@ -1,8 +1,9 @@
 ## August 2017
 
-We are continuing to refactor code and increase coverage of the Slurm API.  We hope to have PySlurm much more robust by the next major Slurm release.
+We are continuing to refactor code and increase coverage of the Slurm API.
 
 The current focus is:
+
 * Get job submission working
 * Improve the examples and documentation 
 * Improve Slurm DB coverage
