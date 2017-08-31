@@ -7,6 +7,7 @@
 
 * [[Installing PySlurm]]
 * [[Basic Usage]]
+* [[Submitting Jobs]]
 * [[API documentation]]
 
 **Development**
