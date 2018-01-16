@@ -2,6 +2,7 @@
 
 * [[About PySlurm]]
 * [[Current Status]]
+* [[Versioning]]
 
 **Getting Started**
 
