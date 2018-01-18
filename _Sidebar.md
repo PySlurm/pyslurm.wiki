@@ -3,6 +3,7 @@
 * [[About PySlurm]]
 * [[Current Status]]
 * [[Versioning]]
+* [[Upload to PyPI]]
 
 **Getting Started**
 
