@@ -22,16 +22,40 @@ On Debian/Ubuntu:
 sudo apt-get install Cython
 ```
 
-### Install in a Python Virtual Environment
+### Install Cython in a Python Virtual Environment
 
+Create a virtual environment called `pyslurmenv`:
+```
+virtualenv pyslurmenv
+```
+
+Activate the new virtual environment and install Cython:
+```
+source pyslurmenv/bin/activate
+pip install Cython
+```
 
 ## Install PySlurm
 
-## Installing Globally
-
-Assuming Slurm libraries and headers are installed in the usual locations (/usr/include/, /usr/lib64):
+Assuming Slurm libraries and headers are installed in the usual locations (/usr/include, /usr/lib64), compile PySlurm with the following command:
 
 ```
 python setup.py build
+```
+
+If the Slurm libraries and headers are in the non-default location, use one or both of the following flags to specify the locations:
+
+```
+python setup.py build --slurm-lib=/path/to/libslurm --slurm-inc=/path/to/slurmheader
+```
+
+To install pyslurm globally on the system, use `sudo`:
+
+```
 sudo python setup.py install
+```
+
+To install pyslurm inside the virtual environment, sudo is not required:
+```
+python setup.py install
 ```
