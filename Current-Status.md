@@ -1,3 +1,10 @@
+## November 2021
+
+The current focus is:
+
+* Release support for Slurm 21.08
+* Add support for Python3.10
+
 ## August 2017
 
 We are continuing to refactor code and increase coverage of the Slurm API.
