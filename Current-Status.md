@@ -4,6 +4,7 @@ The current focus is:
 
 * Release support for Slurm 21.08
 * Add support for Python3.10
+* Remove unicode string tags _(**done**)_
 
 ## August 2017
 
